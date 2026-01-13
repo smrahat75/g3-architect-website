@@ -1,0 +1,292 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+.work-sans-font {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+
+
+/* shared style */
+.bg-light{
+    background-color: rgba(255, 144, 14, 0.1);
+}
+
+.btn{
+    background-color: #FF900E;
+    padding: 20px 25px;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+}
+
+.team-text p, .fact-title p, .sponsor-title p, .feature-text p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #727272;
+    margin-bottom: 32px;
+}
+
+.fact-title h3, .sponsor-title h2, .feature-text h2{
+    font-size: 45px;
+    font-weight: 700;
+    color: #131313;
+}
+
+
+
+/* dark02 */
+.text-gray{
+    color:#424242 ;
+}
+
+/* dark03 */
+
+.text-light-gray{
+    color: #727272;
+}
+
+/* header styles */
+
+
+/* navbar styles */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.brand{
+    font-size: 2.5rem;
+    font-weight:700;
+}
+.nav-item{
+    list-style: none;
+    margin-right: 30px;
+    font-size: 18px;
+    font-weight: 500;
+}
+.nav-links{
+    display: flex;
+}
+.nav-link{
+    text-decoration: none;
+}
+.navbar, .banner{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+
+/* banner styles */
+.banner-content{
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.banner-title{
+    font-size: 64px;
+    font-weight: 700;
+    color: #131313;
+    text-transform: capitalize;
+}
+.banner-discription{
+     font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #727272;
+}
+.banner-img{
+    width: 100%;
+    margin-bottom: 45px;
+}
+
+#team{
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 80px 240px;
+    display: flex;
+    gap: 73px;
+    justify-content: center;
+    align-items: center;
+}
+.team-img{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+.team-text h1{
+    font-size: 45px;
+    color: #131313;
+}
+.team-text .quick{
+    font-weight: 400;
+    color: #727272;
+}
+.team-text .feature{
+    font-weight: 400;
+    color: #FF900E;
+}
+
+
+#feature{
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    gap: 100px;
+}
+.feature-text h2{
+    border-left: 5px solid #FF900E ;
+    padding-left: 20px;
+}
+.feature-card{
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+.feature-card h3{
+    font-size: 20px;
+    font-weight: 600;
+    /* padding-bottom:5px ;*/
+    margin-bottom: 1px;
+}
+.feature-card p{
+    margin: 5px;
+}
+
+.feature-image .year{
+    font-size: 65px;
+    font-weight: 700;
+}
+.feature-image .ex{
+    font-size: 25px;
+    font-weight: 500;
+}
+.feature-image .btn{
+    margin: -80px;
+}
+
+#fact{
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-top: 45px;
+}
+.fact-title{
+    padding-bottom: 100px;
+}
+
+.fact-image{
+   display: flex;
+   padding-left: 40px;
+   justify-content: space-around;
+}
+.fact-img{
+    border: 1px solid #FF900E;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 240px;
+    padding: 40px 20px;
+}
+.fact-img h1{
+    font-size: 45px;
+    font-weight: 600;
+    color: #424242;
+}
+.fact-img p{
+    font-size: 20px;
+    font-weight: 600;
+    color: #727272;
+}
+
+#sponsor{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.sponsor-title{
+    padding-top: 100px;
+    align-items: center;
+   text-align: center;
+}
+.sponsor-image{
+    display: flex;
+   justify-content: space-between;
+   padding-top: 30px;
+   margin-bottom: 100px;
+}
+
+.copy-right{
+    max-width: 1440px;
+    margin: 0 auto;
+    background-color: #FFF4E7;
+    padding: 35px;
+}
+.copy-right p{
+    text-align: center;
+     font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #727272;
+}
+
+
+
+/* responsive media Query*/
+/* মিডিয়া কুয়েরি তে and এর পরে স্পেস আবশ্যক */
+   @media screen and (max-width:576px) {
+    .navbar, .nav-links{
+        flex-direction: column;
+    }
+    .nav-links{
+        align-items: center;
+    }
+
+    #team{
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 80px 50px;
+    display: grid;
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+    }
+    .team-img{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 10px;}
+
+    .fact-image{
+   display: grid;
+   grid-template-columns: repeat(1, 1fr);
+   gap: 10px;
+   align-items: center;
+   /* padding-left: 40px; */
+   justify-content: space-around;
+}
+
+.sponsor-image{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+   padding-top: 30px;
+   margin-bottom: 100px;
+}
+#sponsor{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+
+}
+
